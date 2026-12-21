@@ -1,8 +1,8 @@
 # HERMWG Report
 
-**Work in progress: working drafts only.** This report shows draft material produced by members of the HERM Working Group of the Business Architecture Guild while they collaborate. It is not an official draft, a published deliverable, or a position of the Business Architecture Guild. Content is incomplete, may contain errors, and may change or be removed at any time.
+**Version 1.** This is a browser-viewable Archi HTML report of Version 1 of the BIZBOK_HERM model, as of 21 December 2026, produced by members of the HERM Working Group of the Business Architecture Guild. It is not a published deliverable or a position of the Business Architecture Guild. Content may be incomplete, may contain errors, and may change or be removed at any time.
 
-This is a browser-viewable Archi HTML report of the working group's BIZBOK_HERM model.
+The model also includes scripts that generate views and heatmaps. These show possible scenarios within organisations. They are not Business Architecture Guild positions, and any ratings or scores shown are sample data only.
 
 **View the report:** https://dhunja.github.io/HERMWG_Report/
 
