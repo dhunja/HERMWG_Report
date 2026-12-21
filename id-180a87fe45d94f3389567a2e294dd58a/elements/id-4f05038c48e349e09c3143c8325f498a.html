@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html class="frame" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<title>Approve Accreditation</title>
+
+	<!-- JQUERY -->
+	<script type="text/javascript" src="../../lib/jquery/jquery.min.js"></script>
+	<!-- BOOTSTRAP -->
+	<link type="text/css" rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.yeti.css">
+	<script type="text/javascript" src="../../lib/bootstrap/js/bootstrap-3.4.1.min.js"></script>
+	<!-- REPORT SPECIFIC -->
+	<link type="text/css" rel="stylesheet" href="../../css/model.css">
+	<link type="text/css" rel="stylesheet" href="../../css/i18n.css">
+	<script type="text/javascript" src="../../js/frame.js"></script>
+	<script type="text/javascript" src="../../js/imageMapResizer.min.js"></script>
+</head>
+
+<body>
+	<div class="panel panel-default root-panel">
+
+		<div class="panel-heading root-panel-heading">
+            <!-- Name -->
+               <b>Approve Accreditation</b>
+
+            <!-- If a View with Viewpoint -->
+			   (<span class="i18n-elementtype-ValueStream"></span>)
+			   <a class="glyphicon glyphicon-info-sign" id="hint-ValueStream" target="hint"></a>
+		</div>
+
+		<div class="panel-body root-panel-body">
+		    <!-- If this is a digram model (has children and no bounds) show the image -->
+
+			<div role="tabpanel">
+				<!-- Nav tabs -->
+				<ul class="nav nav-tabs" role="tablist">
+                    <!-- Purpose / Documentation / Content -->
+					   <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-documentation"></a></li>
+
+                    <!-- Properties -->
+                    <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
+
+                    <!-- Analysis -->
+                    	<li role="presentation"><a href="#analysis" aria-controls="analysis" role="tab" data-toggle="tab" class="i18n-analysis"></a></li>
+
+				</ul>
+
+				<!-- Tab panes -->
+				<div class="tab-content">
+					<div role="tabpanel" class="tab-pane active" id="documentation">
+						<div class="documentation" style="white-space:pre-wrap"><div class="markdown-body"><p>The act of the student formally applying for an accreditation and the higher educational institution reviewing and approving.</p>
+</div></div>
+                        <div class="convertlinks documentation" style="white-space:pre-wrap"></div>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="properties">
+						<table class="table table-striped table-hover table-condensed">
+							<thead>
+								<tr>
+									<th class="i18n-key"></th>
+									<th class="i18n-value"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr><td>guild_concept</td><td class="convertlinks no-margin" style="white-space:pre-wrap">Value Stream Stage</td></tr><tr><td>Entrance Criteria</td><td class="convertlinks no-margin" style="white-space:pre-wrap">Learning initiative completed</td></tr><tr><td>Exit Criteria</td><td class="convertlinks no-margin" style="white-space:pre-wrap">Accreditation pending</td></tr>
+							</tbody>
+						</table>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="analysis">
+						<table class="table table-striped table-hover table-condensed" id="used-in-views">
+							<thead>
+								<tr><th colspan="2" class="i18n-used-in-views" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-viewpoint"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr id="used-in-views-id-66af639e74864ad2895b09509bcb6111">
+																	<td><a href="../views/id-66af639e74864ad2895b09509bcb6111.html" target="view" title="Value Stream Map - By Category (with Stages)"> Value Stream Map - By Category (with Stages) </a></td>
+																	<td><span class="i18n-viewpoint-" /></td>
+																</tr>
+							</tbody>
+						</table>
+						<table class="table table-striped table-hover table-condensed" id="model-relations">
+							<thead>
+								<tr><th colspan="4" class="i18n-model-relations" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-type"></th>
+									<th class="i18n-source"></th>
+									<th class="i18n-target"></th>
+								</tr>
+							</thead>
+							<tbody>
+									<tr>
+											<td><a href="../elements/id-49a4b45d94314b75b2e46ec7bc80762b.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-InfluenceRelationship" /></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+											<td><a href="../elements/id-8f7236048076418ebdd2baf7d9cdcfe2.html" target="element"> The student has applied and been approved for an accreditation.</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-156f61f40624440eabe1f6d919446431.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-TriggeringRelationship" /></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+											<td><a href="../elements/id-0aec8f03335e40679a59d8089049e52a.html" target="element"> Receive Accreditation</a></td>
+										</tr>
+									<tr>
+											<td><a href="../elements/id-3954b7e1c6d84ea098d41c82b9bb0015.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-CompositionRelationship" /></td>
+											<td><a href="../elements/id-47030298ab8642d9ac6a0308648bef07.html" target="element"> Obtain Program Accreditation</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-6cb2e93d4c3f4699ad4650f930a85b7c.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-TriggeringRelationship" /></td>
+											<td><a href="../elements/id-37c7e76be0b5419284ceea3e36bf8658.html" target="element"> Determine Plan Progress</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-849c8f40ca434310a0fe323d208af003.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AssociationRelationship" /></td>
+											<td><a href="../elements/id-589eafbf2d104dd4aedef4d739e5014a.html" target="element"> Faculty</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-c16ed2ff5bb84977ac30149cebaf67e3.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AssociationRelationship" /></td>
+											<td><a href="../elements/id-b269a7f47c0248328db56331ff9434a7.html" target="element"> Program Director</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-4d3f585d1c424440bd85fd55428d60d3.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AssociationRelationship" /></td>
+											<td><a href="../elements/id-721b043a451a454a9af2afd1aede5fae.html" target="element"> Registrar</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-2a45ebce6ae9449d8d436c981c0ede58.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AssociationRelationship" /></td>
+											<td><a href="../elements/id-66c8987531454618b913ce9bceecb8c7.html" target="element"> Student</a></td>
+											<td><a href="../elements/id-4f05038c48e349e09c3143c8325f498a.html" target="element"> Approve Accreditation</a></td>
+										</tr>
+							</tbody>
+						</table>
+					</div>
+			  </div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">imageMapResize();</script>
+</body>
+</html>
