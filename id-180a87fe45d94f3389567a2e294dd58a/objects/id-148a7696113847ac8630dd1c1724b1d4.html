@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html class="frame" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<title>Core (1)</title>
+
+	<!-- JQUERY -->
+	<script type="text/javascript" src="../../lib/jquery/jquery.min.js"></script>
+	<!-- BOOTSTRAP -->
+	<link type="text/css" rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.yeti.css">
+	<script type="text/javascript" src="../../lib/bootstrap/js/bootstrap-3.4.1.min.js"></script>
+	<!-- REPORT SPECIFIC -->
+	<link type="text/css" rel="stylesheet" href="../../css/model.css">
+	<link type="text/css" rel="stylesheet" href="../../css/i18n.css">
+	<script type="text/javascript" src="../../js/frame.js"></script>
+	<script type="text/javascript" src="../../js/imageMapResizer.min.js"></script>
+</head>
+
+<body>
+	<div class="panel panel-default root-panel">
+
+		<div class="panel-heading root-panel-heading">
+            <!-- Name -->
+               <b>Core (1)</b>
+
+            <!-- If a View with Viewpoint -->
+			   (<span class="i18n-elementtype-DiagramModelGroup"></span>)
+			   <a class="glyphicon glyphicon-info-sign" id="hint-DiagramModelGroup" target="hint"></a>
+		</div>
+
+		<div class="panel-body root-panel-body">
+		    <!-- If this is a digram model (has children and no bounds) show the image -->
+
+			<div role="tabpanel">
+				<!-- Nav tabs -->
+				<ul class="nav nav-tabs" role="tablist">
+                    <!-- Purpose / Documentation / Content -->
+					   <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-documentation"></a></li>
+
+                    <!-- Properties -->
+                    <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
+
+                    <!-- Analysis -->
+
+						<li role="presentation"><a href="#elements" aria-controls="elements" role="tab" data-toggle="tab" class="i18n-elements"></a></li>
+						<li role="presentation"><a href="#relationships" aria-controls="relationships" role="tab" data-toggle="tab" class="i18n-relationships"></a></li>
+                    <!-- Model, Query Tab -->
+				</ul>
+
+				<!-- Tab panes -->
+				<div class="tab-content">
+					<div role="tabpanel" class="tab-pane active" id="documentation">
+						<div class="documentation" style="white-space:pre-wrap"></div>
+                        <div class="convertlinks documentation" style="white-space:pre-wrap"></div>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="properties">
+						<table class="table table-striped table-hover table-condensed">
+							<thead>
+								<tr>
+									<th class="i18n-key"></th>
+									<th class="i18n-value"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="analysis">
+						<table class="table table-striped table-hover table-condensed" id="used-in-views">
+							<thead>
+								<tr><th colspan="2" class="i18n-used-in-views" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-viewpoint"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+						<table class="table table-striped table-hover table-condensed" id="model-relations">
+							<thead>
+								<tr><th colspan="4" class="i18n-model-relations" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-type"></th>
+									<th class="i18n-source"></th>
+									<th class="i18n-target"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+						<div role="tabpanel" class="tab-pane" id="elements">
+							<table class="table table-striped table-hover table-condensed">
+								<thead>
+									<tr>
+										<th class="i18n-name"></th>
+										<th class="i18n-type"></th>
+									</tr>
+								</thead>
+								<tbody>
+											<tr>
+											    <td> <a href="../elements/id-45c274d290ba412aa10ecc34ad9469b7.html" target="element"> Order Management </a> </td>
+											    <td> <a href="../elements/id-45c274d290ba412aa10ecc34ad9469b7.html" target="element" class="i18n-elementtype-Capability">
+											    </a> </td>
+											</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-8d537cac0743400ea06efdfd764cc450.html" target="element"> Order Access Management </a> </td>
+													    <td> <a href="../elements/id-8d537cac0743400ea06efdfd764cc450.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-e5057d044b2e47018fa2c58111758c08.html" target="element"> Order Access Constraints Definition </a> </td>
+															    <td> <a href="../elements/id-e5057d044b2e47018fa2c58111758c08.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-2ed6f8ee011b455a97fe6fa8552de3f0.html" target="element"> Order Access Constraints Interpretation </a> </td>
+															    <td> <a href="../elements/id-2ed6f8ee011b455a97fe6fa8552de3f0.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-b060c529896243f28f8807f55b8c08a2.html" target="element"> Order Access Enforcement </a> </td>
+															    <td> <a href="../elements/id-b060c529896243f28f8807f55b8c08a2.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-17143e8275b14c0bad809670aa44c21b.html" target="element"> Order Aggregation </a> </td>
+													    <td> <a href="../elements/id-17143e8275b14c0bad809670aa44c21b.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-37b0cfd10e6140379fa736f433b59c6b.html" target="element"> Order Cancellation </a> </td>
+													    <td> <a href="../elements/id-37b0cfd10e6140379fa736f433b59c6b.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-329008885f244a7aa748224d7d9a7878.html" target="element"> Order Closure </a> </td>
+													    <td> <a href="../elements/id-329008885f244a7aa748224d7d9a7878.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-15f2ac45e48b4e82893266ebc4905cfb.html" target="element"> Order Definition </a> </td>
+													    <td> <a href="../elements/id-15f2ac45e48b4e82893266ebc4905cfb.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-3e49c3aa52124646a84e901566eee99a.html" target="element"> Order Establishment </a> </td>
+															    <td> <a href="../elements/id-3e49c3aa52124646a84e901566eee99a.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-60b3ce1c2cb440f5bae19742d384afba.html" target="element"> Order Identification </a> </td>
+															    <td> <a href="../elements/id-60b3ce1c2cb440f5bae19742d384afba.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-2f04aad7793045be8cdcc8f8507487ba.html" target="element"> Order Information Management </a> </td>
+													    <td> <a href="../elements/id-2f04aad7793045be8cdcc8f8507487ba.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-13dd1b4599924bbf9e7d6cba4c85bddf.html" target="element"> Order Analytics Management </a> </td>
+															    <td> <a href="../elements/id-13dd1b4599924bbf9e7d6cba4c85bddf.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-8a062f3afab94b63a53362c49f047216.html" target="element"> Order History Management </a> </td>
+															    <td> <a href="../elements/id-8a062f3afab94b63a53362c49f047216.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-fde158ada7a74fcd84a4c4daf49135bd.html" target="element"> Order Profile Management </a> </td>
+															    <td> <a href="../elements/id-fde158ada7a74fcd84a4c4daf49135bd.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-f307d60ea16149c3a35d46f4816828a3.html" target="element"> Order State Management </a> </td>
+															    <td> <a href="../elements/id-f307d60ea16149c3a35d46f4816828a3.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-22ef19fba35644fcaafcc1d202c25eb5.html" target="element"> Order Type Management </a> </td>
+															    <td> <a href="../elements/id-22ef19fba35644fcaafcc1d202c25eb5.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-ba2fbe664c76403a95f712ec26ffd2c3.html" target="element"> Order Item Management </a> </td>
+													    <td> <a href="../elements/id-ba2fbe664c76403a95f712ec26ffd2c3.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-3d52c9ef2506449cb00328109c47bff4.html" target="element"> Order Item Definition </a> </td>
+															    <td> <a href="../elements/id-3d52c9ef2506449cb00328109c47bff4.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-4ed16288f29045959e00d6810f98c34e.html" target="element"> Order Item Establishment </a> </td>
+																	    <td> <a href="../elements/id-4ed16288f29045959e00d6810f98c34e.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-36b5ccc236e6478b818eda6b00cd0946.html" target="element"> Order Item Identification </a> </td>
+																	    <td> <a href="../elements/id-36b5ccc236e6478b818eda6b00cd0946.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+															
+															<tr>
+															    <td> <a href="../elements/id-a4e4891c78324b598ac3e92703ab55f1.html" target="element"> Order Item Information Management </a> </td>
+															    <td> <a href="../elements/id-a4e4891c78324b598ac3e92703ab55f1.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-32fc72861cb14c129a8341022628ec84.html" target="element"> Order Item Analytics Management </a> </td>
+																	    <td> <a href="../elements/id-32fc72861cb14c129a8341022628ec84.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-d1bf3eede37d4877bae0d50c5072c88b.html" target="element"> Order Item History Management </a> </td>
+																	    <td> <a href="../elements/id-d1bf3eede37d4877bae0d50c5072c88b.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-40244ffdd430426aabb0d9c353524e7c.html" target="element"> Order Item Profile Management </a> </td>
+																	    <td> <a href="../elements/id-40244ffdd430426aabb0d9c353524e7c.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-87b3c5dc8c5043f998bd942ca0f73f55.html" target="element"> Order Item State Management </a> </td>
+																	    <td> <a href="../elements/id-87b3c5dc8c5043f998bd942ca0f73f55.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-271283da2bbf42b1bceb3ec514ff6138.html" target="element"> Order Item Type Management </a> </td>
+																	    <td> <a href="../elements/id-271283da2bbf42b1bceb3ec514ff6138.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+															
+															<tr>
+															    <td> <a href="../elements/id-b0c0ee985a244689a247f888a5ee4049.html" target="element"> Order Item Matching </a> </td>
+															    <td> <a href="../elements/id-b0c0ee985a244689a247f888a5ee4049.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-fa8479ed18ae4eaa94790197dd905342.html" target="element"> Order Item/Asset Matching </a> </td>
+																	    <td> <a href="../elements/id-fa8479ed18ae4eaa94790197dd905342.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-8300ba97d2d548f4ad0b6570e2b057fb.html" target="element"> Order Item/Product Matching </a> </td>
+																	    <td> <a href="../elements/id-8300ba97d2d548f4ad0b6570e2b057fb.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-420e8587378745889ed6be8044feb7ba.html" target="element"> Order Item/Work Item Matching </a> </td>
+																	    <td> <a href="../elements/id-420e8587378745889ed6be8044feb7ba.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+															
+															<tr>
+															    <td> <a href="../elements/id-cb03ec9ed7e440f38b091e34beb529d6.html" target="element"> Order Item Risk Management </a> </td>
+															    <td> <a href="../elements/id-cb03ec9ed7e440f38b091e34beb529d6.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-6c2240cbf8f34d4f9f9a7a4cc7e7e8b7.html" target="element"> Order Item Risk Aggregation </a> </td>
+																	    <td> <a href="../elements/id-6c2240cbf8f34d4f9f9a7a4cc7e7e8b7.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-68083655d3dd4a7582a6ede67831b322.html" target="element"> Order Item Risk Level Determination </a> </td>
+																	    <td> <a href="../elements/id-68083655d3dd4a7582a6ede67831b322.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+																	<tr>
+																	    <td> <a href="../elements/id-02e61c1beff74cb3bc163ceceff76c99.html" target="element"> Order Item Risk Threshold Determination </a> </td>
+																	    <td> <a href="../elements/id-02e61c1beff74cb3bc163ceceff76c99.html" target="element" class="i18n-elementtype-Capability">
+																	    </a> </td>
+																	</tr>
+
+															
+															<tr>
+															    <td> <a href="../elements/id-ea98a254d3714ece923c87ced2a2f15a.html" target="element"> Order Item Validation </a> </td>
+															    <td> <a href="../elements/id-ea98a254d3714ece923c87ced2a2f15a.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-69d196d0887740868cc4df2727d384d9.html" target="element"> Order Item Valuation </a> </td>
+															    <td> <a href="../elements/id-69d196d0887740868cc4df2727d384d9.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-ad3950928dc54e778dafdb5ab4cd54a9.html" target="element"> Order Matching </a> </td>
+													    <td> <a href="../elements/id-ad3950928dc54e778dafdb5ab4cd54a9.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-48d090482784466b92e116bc1a0471d0.html" target="element"> Order/Agreement Matching </a> </td>
+															    <td> <a href="../elements/id-48d090482784466b92e116bc1a0471d0.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-3e8faa20fc0342589287b8280e557d23.html" target="element"> Order/Channel Matching </a> </td>
+															    <td> <a href="../elements/id-3e8faa20fc0342589287b8280e557d23.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-4c8c2536148449b1a97fa8850d9cb830.html" target="element"> Order/Customer Matching </a> </td>
+															    <td> <a href="../elements/id-4c8c2536148449b1a97fa8850d9cb830.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-79101a2db62248358d6f79c28c44b5ef.html" target="element"> Order/Facility Matching </a> </td>
+															    <td> <a href="../elements/id-79101a2db62248358d6f79c28c44b5ef.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-8947cbb792414bc88019445eea212459.html" target="element"> Order/Human Resource Matching </a> </td>
+															    <td> <a href="../elements/id-8947cbb792414bc88019445eea212459.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-2019167a612045e4b53a8d37318fa9a0.html" target="element"> Order/Order Matching </a> </td>
+															    <td> <a href="../elements/id-2019167a612045e4b53a8d37318fa9a0.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-eef05411e38442a4875ca9a139204fa7.html" target="element"> Order/Partner Matching </a> </td>
+															    <td> <a href="../elements/id-eef05411e38442a4875ca9a139204fa7.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-445120e7546d42fa856645841ebb13fc.html" target="element"> Order/Payment Matching </a> </td>
+															    <td> <a href="../elements/id-445120e7546d42fa856645841ebb13fc.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-5d3f6de5fa9c4996882587e9494b78f6.html" target="element"> Order Placement </a> </td>
+													    <td> <a href="../elements/id-5d3f6de5fa9c4996882587e9494b78f6.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-b54657313ee446dfa0924ca422c39bb7.html" target="element"> Order Risk Management </a> </td>
+													    <td> <a href="../elements/id-b54657313ee446dfa0924ca422c39bb7.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-17169e97f4124590bfa0f79ad459a0bc.html" target="element"> Order Risk Aggregation </a> </td>
+															    <td> <a href="../elements/id-17169e97f4124590bfa0f79ad459a0bc.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-1fae8c8e04864af6ae361001579bc50f.html" target="element"> Order Risk Level Determination </a> </td>
+															    <td> <a href="../elements/id-1fae8c8e04864af6ae361001579bc50f.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+															<tr>
+															    <td> <a href="../elements/id-15d87fca37b243ab8d60c4645c01037a.html" target="element"> Order Risk Threshold Determination </a> </td>
+															    <td> <a href="../elements/id-15d87fca37b243ab8d60c4645c01037a.html" target="element" class="i18n-elementtype-Capability">
+															    </a> </td>
+															</tr>
+
+													
+													<tr>
+													    <td> <a href="../elements/id-57c5c249acb045fc8f43c67bf7f680fd.html" target="element"> Order Splitting </a> </td>
+													    <td> <a href="../elements/id-57c5c249acb045fc8f43c67bf7f680fd.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-2da09497473c401a8684daa091a117ca.html" target="element"> Order Suspension </a> </td>
+													    <td> <a href="../elements/id-2da09497473c401a8684daa091a117ca.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-907f8e3e66014ecbbf9aec295b4d6df2.html" target="element"> Order Validation </a> </td>
+													    <td> <a href="../elements/id-907f8e3e66014ecbbf9aec295b4d6df2.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+													<tr>
+													    <td> <a href="../elements/id-7ea47fbed19c4e2494b6ca03e5de8b21.html" target="element"> Order Valuation </a> </td>
+													    <td> <a href="../elements/id-7ea47fbed19c4e2494b6ca03e5de8b21.html" target="element" class="i18n-elementtype-Capability">
+													    </a> </td>
+													</tr>
+
+											
+
+								</tbody>
+							</table>
+						</div>
+						<div role="tabpanel" class="tab-pane" id="relationships">
+							<table class="table table-striped table-hover table-condensed">
+								<thead>
+									<tr>
+										<th class="i18n-name"></th>
+										<th class="i18n-type"></th>
+										<th class="i18n-source"></th>
+										<th class="i18n-target"></th>
+									</tr>
+								</thead>
+								<tbody>
+													
+													
+													
+															
+															
+															
+															
+													
+													
+													
+											
+
+								</tbody>
+							</table>
+						</div>
+			  </div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">imageMapResize();</script>
+</body>
+</html>
